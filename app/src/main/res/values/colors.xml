@@ -1,0 +1,12 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="sport_primary">#163A5F</color>
+    <color name="sport_dark">#102A43</color>
+    <color name="sport_surface">#F1F5F9</color>
+    <color name="sport_text">#172B42</color>
+    <color name="sport_accent">#237E85</color>
+    <color name="sport_sale">#D32F2F</color>
+    <color name="sport_light">#DBE5EF</color>
+</resources>

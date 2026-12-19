@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/sport_surface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="@color/sport_primary">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="65dp"
+                    android:layout_height="65dp"
+                    android:src="@drawable/ic_sport"
+                    android:contentDescription="@string/app_name" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_name"
+                    android:textColor="@color/white"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/subtitle"
+                    android:textColor="@color/white"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:id="@+id/tabTraining"
+                style="@style/CategoryTab"
+                android:text="@string/category_training" />
+
+            <TextView
+                android:id="@+id/tabTrainers"
+                style="@style/CategoryTab"
+                android:text="@string/category_trainers" />
+
+            <TextView
+                android:id="@+id/tabMembership"
+                style="@style/CategoryTab"
+                android:text="@string/category_membership" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/item1"
+                style="@style/ItemName"
+                android:text="@string/training_1" />
+
+            <TextView
+                android:id="@+id/info1"
+                style="@style/ItemInfo"
+                android:text="@string/time_1" />
+
+            <TextView
+                android:id="@+id/item2"
+                style="@style/ItemName"
+                android:text="@string/training_2" />
+
+            <TextView
+                android:id="@+id/info2"
+                style="@style/ItemInfo"
+                android:text="@string/time_2" />
+
+            <TextView
+                android:id="@+id/item3"
+                style="@style/ItemName"
+                android:text="@string/training_3" />
+
+            <TextView
+                android:id="@+id/info3"
+                style="@style/ItemInfo.Sale"
+                android:text="@string/time_3" />
+
+            <TextView
+                style="@style/ItemName"
+                android:layout_marginTop="24dp"
+                android:text="@string/gallery_title" />
+
+            <GridLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp"
+                android:columnCount="3">
+
+                <ImageView
+                    style="@style/SportPhoto"
+                    android:src="@drawable/gym_1"
+                    android:contentDescription="@string/gym_photo" />
+
+                <ImageView
+                    style="@style/SportPhoto"
+                    android:src="@drawable/gym_2"
+                    android:contentDescription="@string/gym_photo" />
+
+                <ImageView
+                    style="@style/SportPhoto"
+                    android:src="@drawable/gym_3"
+                    android:contentDescription="@string/gym_photo" />
+
+                <ImageView
+                    style="@style/SportPhoto"
+                    android:src="@drawable/gym_4"
+                    android:contentDescription="@string/gym_photo" />
+
+                <ImageView
+                    style="@style/SportPhoto"
+                    android:src="@drawable/gym_5"
+                    android:contentDescription="@string/gym_photo" />
+
+                <ImageView
+                    style="@style/SportPhoto"
+                    android:src="@drawable/gym_6"
+                    android:contentDescription="@string/gym_photo" />
+
+            </GridLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp"
+                android:theme="@style/Theme.SportButtons">
+
+                <Button
+                    android:id="@+id/btnShare"
+                    style="@style/SportButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="4dp"
+                    android:text="@string/btn_share" />
+
+                <Button
+                    android:id="@+id/btnExport"
+                    style="@style/SportButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:text="@string/btn_export" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnAbout"
+                style="@style/SportButton"
+                android:layout_width="match_parent"
+                android:text="@string/btn_about" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

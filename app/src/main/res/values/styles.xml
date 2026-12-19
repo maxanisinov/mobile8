@@ -1,0 +1,49 @@
+<resources>
+
+    <style name="CategoryTab">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/sport_text</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@color/sport_light</item>
+    </style>
+
+    <style name="ItemName">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/sport_text</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+
+    <style name="ItemInfo">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/sport_accent</item>
+    </style>
+
+    <style name="ItemInfo.Sale">
+        <item name="android:textColor">@color/sport_sale</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SportPhoto">
+        <item name="android:layout_width">90dp</item>
+        <item name="android:layout_height">65dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:scaleType">centerCrop</item>
+    </style>
+
+    <style name="SportButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:backgroundTint">@color/sport_primary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+</resources>

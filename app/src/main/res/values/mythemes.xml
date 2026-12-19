@@ -1,0 +1,35 @@
+<resources>
+
+    <style name="Theme.SportClub"
+        parent="Theme.AppCompat.Light.NoActionBar">
+
+        <item name="colorPrimary">@color/sport_primary</item>
+        <item name="colorPrimaryDark">@color/sport_dark</item>
+        <item name="colorAccent">@color/sport_accent</item>
+
+        <item name="android:windowBackground">
+            @color/sport_surface
+        </item>
+
+        <item name="android:textColorPrimary">
+            @color/sport_text
+        </item>
+
+        <item name="android:statusBarColor">
+            @color/sport_dark
+        </item>
+
+        <item name="android:navigationBarColor">
+            @color/sport_dark
+        </item>
+
+    </style>
+
+    <style name="Theme.SportButtons"
+        parent="ThemeOverlay.AppCompat.Light">
+
+        <item name="colorAccent">@color/sport_accent</item>
+
+    </style>
+
+</resources>

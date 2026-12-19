@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Sport Club</string>
+    <string name="subtitle">Твой путь к сильному телу</string>
+
+    <string name="category_training">Тренировки</string>
+    <string name="category_trainers">Тренеры</string>
+    <string name="category_membership">Абонементы</string>
+
+    <string name="training_1">Силовая тренировка</string>
+    <string name="training_2">Кардиотренировка</string>
+    <string name="training_3">Функциональная тренировка</string>
+
+    <string name="time_1">Пн, Ср, Пт — 18:00</string>
+    <string name="time_2">Вт, Чт — 17:00</string>
+    <string name="time_3">Сб — 12:00</string>
+
+    <string name="trainer_1">Александр Иванов</string>
+    <string name="trainer_2">Мария Петрова</string>
+    <string name="trainer_3">Дмитрий Смирнов</string>
+
+    <string name="trainer_info_1">Силовые тренировки</string>
+    <string name="trainer_info_2">Кардио и фитнес</string>
+    <string name="trainer_info_3">Функциональные тренировки</string>
+
+    <string name="membership_1">Абонемент на месяц</string>
+    <string name="membership_2">Абонемент на 3 месяца</string>
+    <string name="membership_3">Абонемент на год</string>
+
+    <string name="price_1">2 500 ₽</string>
+    <string name="price_2">6 500 ₽</string>
+    <string name="price_3">20 000 ₽ — акция</string>
+
+    <string name="gallery_title">Наш спортивный зал</string>
+    <string name="gym_photo">Фото спортивного зала</string>
+
+    <string name="btn_share">Поделиться</string>
+    <string name="btn_export">Экспорт</string>
+    <string name="btn_about">О клубе</string>
+    <string name="btn_close">Закрыть</string>
+
+    <string name="about_title">О спортивном клубе</string>
+    <string name="about_text">Sport Club — современный спортивный клуб для начинающих и опытных спортсменов.\n\nРежим работы: 08:00–22:00.\n\nРазработчик: Анисимов Максим, 2ПК-1.</string>
+
+    <string name="theme_name">Theme.SportClub</string>
+    <string name="dialog_export_title">Экспорт данных</string>
+    <string name="dialog_export_message">Сохранить информацию в текстовый файл?</string>
+    <string name="export_success">Файл успешно сохранён</string>
+    <string name="export_error">Ошибка сохранения файла</string>
+    <string name="export_filename">sport_club.txt</string>
+    <string name="export_theme">Тема: %1$s\n</string>
+    <string name="export_category">Категория: %1$s\n</string>
+</resources>
